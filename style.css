@@ -757,59 +757,6 @@ h4 {
     
 }
 
-/* --------- Tablets (max-width: 768px) --------- */
-
-/* @media only screen and (max-width: 768px) {
-    .navbar {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-    .lists ul a  {
-        flex-direction: column;
-        display: none;
-        gap: 10px;
-    }
-    .btn {
-        display: none;
-        flex-direction: column;
-        gap: 8px;
-    }
-    .txt-image-holder,
-    .sub-franchise,
-    .cards,
-    .sub-village,
-    .loc-holder,
-    footer {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-    .card-holder,
-    .location {
-        width: 80%;
-        margin-bottom: 15px;
-    }
-    .card-image img,
-    .loc-img img,
-    .sub-img img,
-    .img-village img {
-        width: 100%;
-        height: auto;
-    }
-} */
-/* @media only screen and (max-width:480px) {
-    .image img {
-        width: 100%;
-    }
-
-    .text-img {
-        margin: 32px;
-    }
-    .sub-franchise{
-        flex-direction: column;
-    }
-} */
 
 /* --------- Mobile (max-width: 480px) --------- */
 @media only screen and (max-width: 480px) {
